@@ -230,7 +230,6 @@ Acheron-Loader/
 ├── main.cpp                        # Entry point
 ├── .gitignore                      # Arquivos ignorados pelo Git
 ├── README.md                       # Este arquivo
-├── LICENSE                         # Licença MIT
 ├── src/
 │   ├── core/
 │   │   ├── syscalls_advanced.cpp   # Syscall Manager
@@ -305,11 +304,6 @@ Todas as técnicas implementadas neste projeto são **publicamente documentadas*
 
 ---
 
-## 📄 Licença
-
-Este projeto está sob a **MIT License**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
-
----
 
 ## 👤 Autor
 
